@@ -1,0 +1,6 @@
+id,name,phone number,email
+1,Vishal,+1000000000,vishal@example.com
+2,Likitha,+1000000001,wrong-email
+3,Sai,+1000000002,sai@example.com
+4,Sai Duplicate,+1000000003,sai@example.com
+5,,+1000000004,blankname@example.com

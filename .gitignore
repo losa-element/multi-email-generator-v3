@@ -1,0 +1,29 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Google OAuth secrets/tokens
+credentials.json
+token.json
+.secret/
+
+# Runtime folders
+uploads/
+reports/
+test_reports/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
